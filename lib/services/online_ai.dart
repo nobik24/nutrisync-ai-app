@@ -3,7 +3,7 @@ import 'package:http/http.dart' as http;
 import 'memory_service.dart';
 
 class OnlineAI {
-  static const String apiKey = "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";
+  static const String apiKey = "ADD_YOUR_API_KEY";
 
   static Future<String> getResponse(
     String input,
